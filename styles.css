@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #667eea;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Formulario */
+.form-box {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #5568d3;
+}
+
+/* Filtros */
+.filtros {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filtro-btn {
+    flex: 1;
+    padding: 10px;
+    background: white;
+    color: #666;
+    border: 2px solid #ddd;
+}
+
+.filtro-btn.active {
+    background: #667eea;
+    color: white;
+}
+
+/* Contador */
+#contador {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Tareas */
+.tarea {
+    background: white;
+    border: 2px solid #e2e8f0;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+}
+
+.tarea:hover {
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.2);
+    transform: translateY(-4px);
+    border-color: #667eea;
+}
+
+.tarea h3 {
+    color: #ff0606;
+    font-size: 1.5em;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.tarea .descripcion {
+    color: #9bacc9;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.prioridad-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-size: 0.85em;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.prioridad-alta { background: #fed7d7; color: #c53030; }
+.prioridad-media { background: #feebc8; color: #c05621; }
+.prioridad-baja { background: #c6f6d5; color: #22543d; }
+
+.tarea button {
+    width: 100%;
+    padding: 14px;
+    background: #f56565;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.05em;
+    transition: all 0.2s;
+}
+
+.tarea button:hover {
+    background: #e53e3e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(245, 101, 101, 0.4);
+}
+
+.sin-tareas {
+    text-align: center;
+    color: #a0aec0;
+    padding: 50px;
+    background: #f7fafc;
+    border-radius: 12px;
+    border: 3px dashed #cbd5e0;
+}
+
+
+
+/* boton de tema */
+
+#tema-btn {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    width: auto;
+    padding: 8px 10px;
+    font-size: 16px;
+    border-radius: 50%;
+}
+
+/* Tema oscuro */
+body.oscuro {
+    background: #1a202c;
+}
+
+body.oscuro .container,
+body.oscuro .tarea,
+body.oscuro .form-box,
+body.oscuro #contador {
+    background: #2d3748;
+    color: white;
+}
+
+body.oscuro h1,
+body.oscuro h2 {
+    color: #90cdf4;
+}
+
+
+/* botones de cambiado de estado */
+
+.acciones {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.estado-btn {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* que las letras no se salgan de la pantalla */
+
+.tarea .descripcion {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}

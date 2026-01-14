@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Gestor de Tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <button id="tema-btn">🌙</button>
+
+    <div class="container">
+        <h1>TaskFlow</h1>
+        
+        <!-- Formulario -->
+        <div class="form-box">
+            <h2>Nueva Tarea</h2>
+            <form id="task-form">
+                <input type="text" id="titulo" placeholder="Título de la tarea" required>
+                <textarea id="descripcion" placeholder="Descripción" required></textarea>
+                <select id="prioridad">
+                    <option value="baja">Baja</option>
+                    <option value="media" selected>Media</option>
+                    <option value="alta">Alta</option>
+                </select>
+                <button type="submit">Crear Tarea</button>
+            </form>
+        </div>
+
+        <!-- Filtros -->
+        <div class="filtros">
+            <button class="filtro-btn active" data-estado="todas">Todas</button>      <!--data-estado es para que se guarde la info((todas, pendiente, en proceso, completada))dentro de este -->
+            <button class="filtro-btn" data-estado="pendiente">Pendiente</button>     <!-- data estado es el que hace cambiar entre cada filtro -->
+            <button class="filtro-btn" data-estado="en proceso">En Proceso</button>
+            <button class="filtro-btn" data-estado="completada">Completada</button>
+        </div>
+
+        <!-- Contador -->
+        <div id="contador"></div>
+
+        <!-- Lista de tareas -->
+        <div id="task-container"></div>        <!-- Task-container -->
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
